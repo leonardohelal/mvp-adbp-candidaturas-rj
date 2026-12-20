@@ -2,7 +2,7 @@
 
 MVP da sprint **Análise de Dados e Boas Práticas**, pós-graduação em Ciência de Dados e Analytics da PUC-Rio.
 
-**Autor:** ✍️ seu nome completo
+**Autor:** Leonardo Pires Helal
 
 **Notebook no Colab:** https://colab.research.google.com/github/leonardohelal/mvp-adbp-candidaturas-rj/blob/main/MVP_ADBP_candidaturas_RJ.ipynb
 

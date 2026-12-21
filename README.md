@@ -17,10 +17,6 @@ Comparar o perfil de quem se candidata a vereador com o de quem se elege, por g�
 - **H3:** a maioria das listas cumpre a cota mínima de 30% de candidaturas de cada gênero, mas uma parte fica abaixo do mínimo, e essa parte diminui ao longo do tempo.
 - **H4:** uma parte relevante das pessoas que concorreram em duas eleições seguidas muda a cor/raça declarada, e de 2016 para 2020 as mudanças de branca para parda ou preta superam as mudanças no sentido contrário.
 
-## Principais resultados
-
-✍️ *Escreva aqui, com suas palavras, de 3 a 5 frases com os números que você destacou nas respostas da seção 6 do notebook.*
-
 ## Conteúdo do repositório
 
 | Arquivo | O que é |

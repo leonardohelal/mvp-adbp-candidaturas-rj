@@ -17,6 +17,12 @@ Comparar o perfil de quem se candidata a vereador com o de quem se elege, por g�
 - **H3:** a maioria das listas cumpre a cota mínima de 30% de candidaturas de cada gênero, mas uma parte fica abaixo do mínimo, e essa parte diminui ao longo do tempo.
 - **H4:** uma parte relevante das pessoas que concorreram em duas eleições seguidas muda a cor/raça declarada, e de 2016 para 2020 as mudanças de branca para parda ou preta superam as mudanças no sentido contrário.
 
+## Principais resultados
+
+As candidaturas a vereador no RJ ficaram mais diversas entre 2016 e 2024: a participação de pessoas pretas e pardas e a de candidaturas com ensino superior cresceram, e a de mulheres aumentou de forma tímida.
+
+Essa diversidade, porém, não chega aos eleitos na mesma proporção. Mulheres e pessoas negras continuam sub-representadas entre os eleitos, a distância em relação às candidaturas aumentou (H1 não se confirma), e mulheres negras têm a menor taxa de eleição nos três anos (H2 se confirma).
+
 ## Conteúdo do repositório
 
 | Arquivo | O que é |
